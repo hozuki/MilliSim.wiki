@@ -15,3 +15,10 @@ Extensibility of MilliSim is provided by [Managed Extensibility Framework](https
 To develop a plugin project, you should add the [System.Composition NuGet package](https://www.nuget.org/packages/System.Composition/) and reference the assemblies. To declare a class as a plugin, you should mark the class with an `ExportAttribute`. Please refer to the wiki pages in each kind of plugins for more details.
 
 Please remember that *every* plugin class will be instantiated by its *public, parameterless constructor*. Each class will be instantiated only once.
+
+The compiled plugin assemblies should be placed at:
+
+- `$WORK_DIR`, or
+- `$WORK_DIR/plugins`,
+
+where `$WORK_DIR` is MilliSim's working directory. They will be automatically discovered by MEF. Exact case naming ("plugins", not "Plugins") is suggested.
