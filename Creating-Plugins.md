@@ -1,5 +1,3 @@
-# Creating Plugins for MilliSim
-
 MilliSim is designed to support *extensions*, or, in a more common word, *plugins*. The program itself provides some core features, and all the rest is up to plugins.
 
 MilliSim supports these kinds of plugins:
