@@ -22,3 +22,11 @@ The compiled plugin assemblies should be placed at:
 - `$WORK_DIR/plugins`,
 
 where `$WORK_DIR` is MilliSim's working directory. They will be automatically discovered by MEF. Exact case naming ("plugins", not "Plugins") is suggested.
+
+# Choosing the Right Version
+
+As MilliSim updates, its version number increases, and its APIs subject to change. MilliSim uses the version format `major.minor.revision.build`. Please note that this format is *similar* to [semver](http://semver.org/), but different from [`System.Version`](https://msdn.microsoft.com/en-us/library/system.version.aspx) class in the order of `Build` and `Revision`.
+
+Every minor version release will have its own branch. For example, [this branch](https://github.com/hozuki/MilliSim/tree/rel-v0.1) is for version 0.1. Please checkout the branch after cloning the repository, and develop your plugins based on the code of that branch.
+
+Since MilliSim is still in its alpha stage (v0.x), the APIs may be incompatible between versions. Currently please use your plugin only for the minor version you are targeting to. However, in the worst case, it is guaranteed that the APIs will stay the same in every revision update.
